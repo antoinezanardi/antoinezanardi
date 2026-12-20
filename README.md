@@ -35,8 +35,16 @@ Hi 👋🏼 ! I'm **Antoine ZANARDI**, a happy and proud ✨ **Web FullStack Dev
         <a href="https://github.com/antoinezanardi/goat-it-web-game"><img src="https://img.shields.io/github/stars/antoinezanardi/goat-it-web-game?style=flat-square&logo=github&label=Web%20Game" alt="Web Game stars"/></a>
         <a href="https://github.com/antoinezanardi/goat-it-api"><img src="https://img.shields.io/github/stars/antoinezanardi/goat-it-api?style=flat-square&logo=github&label=API" alt="API stars"/></a>
         <a href="https://github.com/antoinezanardi/goat-it-web-admin"><img src="https://img.shields.io/github/stars/antoinezanardi/goat-it-web-admin?style=flat-square&logo=github&label=Web%20Admin" alt="Web Admin stars"/></a>
+        <a href="https://github.com/antoinezanardi/goat-it-infra"><img src="https://img.shields.io/github/stars/antoinezanardi/goat-it-infra?style=flat-square&logo=github&label=Infra" alt="Infra stars"/></a>
+        <a href="https://github.com/antoinezanardi/goat-it-agents"><img src="https://img.shields.io/github/stars/antoinezanardi/goat-it-agents?style=flat-square&logo=github&label=Agents" alt="Agents stars"/></a>
       </p>
-      <p><img src="https://skillicons.dev/icons?i=nuxt,vue,ts,nestjs,mongodb" alt="Goat It stack"/></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nuxt,vue,ts,nestjs,mongodb" alt="Goat It app stack"/>
+        <br/>
+        <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,bash,debian,python" alt="Goat It infra and agents stack"/>
+        <br/>
+        <img src="https://img.shields.io/badge/-OpenCode-black?style=for-the-badge&logo=opencode" alt="OpenCode"/>
+      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://werewolves-assistant.com"><img src="assets/werewolves.png" alt="Werewolves Assistant" width="100%"/></a>
